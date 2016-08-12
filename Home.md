@@ -6,7 +6,7 @@
 
 ## Open a directory
 
-    open <percorso>
+    open <dirsource>
 
 ### Open my dir
 
@@ -22,15 +22,15 @@
 
 ## Help
 
-    <nome comando> --help
+    <commandname> --help
 
 or
 
-    <nome comando> -h
+    <commandname> -h
 
 ## How to open manuals
 
-    man <nome comando>
+    man <commandname>
 
 ### Searching in "man":
 
@@ -48,7 +48,7 @@ Use `n` to scroll
 
 ## Change directory
 
-    cd <nome directory> o <percorso directory>
+    cd <directoryname> o <directorysource>
 
 ## Create a directory
 
