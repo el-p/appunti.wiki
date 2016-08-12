@@ -1,44 +1,44 @@
-# COMANDI UNIX
+# UNIX CONTROLS
 
-## Directory in cui mi trovo
+## Where AM I?
 
     pwd
 
-## Aprire una directory
+## Open a directory
 
     open <percorso>
 
-Ad esempio, per aprire la directory in cui mi trovo:
+### Open my dir
 
     open .
 
-Per aprire il Desktop del mio profilo:
+### Open my Desktop profile
 
     open ~/Desktop
 
-## Come vedere il contenuto di una cartella:
+## Directory content
 
     ls -alGh
 
-## Vedere l'help:
+## Help
 
     <nome comando> --help
 
-oppure:
+or
 
     <nome comando> -h
 
-## Come vedere il manuale di un comando
+## How to open manuals
 
     man <nome comando>
 
-## Ricerca di una parola nel "man":
+### Searching in "man":
 
-    /<parola parziale>
+    /<start writing...>
 
-Usare `n` per scorrere tra i risultati
+Use `n` to scroll
 
-## Permessi dei file / directory: 
+## Files / directories permissions : 
 
 | dir  | elsapassioni |   group   |  other   |
 |------|--------------|-----------|----------|
@@ -46,26 +46,50 @@ Usare `n` per scorrere tra i risultati
 |      |              |           |          |
 
 
-## Cambiare directory:
+## Change directory
 
     cd <nome directory> o <percorso directory>
 
-## Creare una directory:
+## Create a directory
 
     mkdir <nome directory>
 
-### Create una catena di directory
-
+### Create a series of directories
     mkdir -p <nome1>/<nome2>/<nome3>/...
+### Create a series of directories in the same one
+    mkdir -p <directoryname>/{dir1,dir2,dir3}
+### Delete a directory
+    rm -rf <directoryname>
+### Delete a single file
+    rm <filesource>
 
-### Creare una serie di directory nella stessa cartella
+## Create a shortcut
 
-    mkdir -p <nome cartella>/{cartella1,cartella2,cartella3}
+    alias <myshortcut>="command [OPTIONS]"
 
-### Rimuovere una directory
-    rm -rf <nome directory>
-### Rimuovere un file
-    rm <Percorso del file>
+Es.
+    alias ll="ls -alGH" 
+
+## Save shortcuts (bash)
+    open .bash_profile
+Write
+    alias <myshortcut>="command [OPTIONS]"
+Save (TextEdit)
+
+### Create a bash profile
+    touch .bash_profile
+
+### Read a (bash) file 
+    source <filename>
+(Write all source if in another dir or `cd` to reach it!)
+Also great to 'refresh' the shell
+
+## A few *TIPS*
+~ alt+5 (tilde)
+` alt+9 (backticks)
+
+
+
 
 
 
