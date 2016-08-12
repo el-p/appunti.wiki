@@ -16,7 +16,7 @@
 
     open ~/Desktop
 
-## Directory content
+## Directory contents
 
     ls -alGh
 
