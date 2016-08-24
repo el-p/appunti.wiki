@@ -6,7 +6,7 @@
 
 ## Open a directory
 
-    open <dirsource>
+    open <directoryPath>
 
 ### Open my dir
 
@@ -23,9 +23,6 @@
 ## Help
 
     <commandname> --help
-
-or
-
     <commandname> -h
 
 ## How to open manuals
@@ -48,7 +45,7 @@ Use `n` to scroll
 
 ## Change directory
 
-    cd <directoryname> o <directorysource>
+    cd <directoryname> o <directorypath>
 
 ## Create a directory
 
@@ -76,13 +73,13 @@ Write
     alias <myshortcut>="command [OPTIONS]"
 Save (TextEdit)
 
-### Create a bash profile
-    touch .bash_profile
+### Create a bash profile (create a file *.*)
+    touch .bash_profile <fileName>
 
 ### Read a (bash) file 
     source <filename>
-(Write all source if in another dir or `cd` to reach it!)
-Also great to 'refresh' the shell
+(Write /path when you're not in the same file dir or `cd` to move in it)
+Also great to 'refresh' the shell quickly ;)
 
 ## A few *TIPS*
 ~ alt+5 (tilde)
